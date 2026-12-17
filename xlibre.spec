@@ -31,7 +31,7 @@
 %define extension_minor 0
 
 Name:		xlibre
-Version:	25.2.3%{?git:~%{git}}
+Version:	25.2.4%{?git:~%{git}}
 Release:	1
 Summary:	X11 server
 Group:		System/X11
@@ -326,6 +326,7 @@ x11-server-xorg is the new generation of X server from X.Org.
 %doc %{_mandir}/man1/Xserver.*
 %doc %{_mandir}/man5/xorg.conf.*
 %doc %{_mandir}/man5/Xwrapper.config.*
+%{_datadir}/xorg-server/abi/
 %{_datadir}/X11/xorg.conf.d/10-quirks.conf
 %{_datadir}/X11/xorg.conf.d/00-modules.conf
 %{_datadir}/X11/xorg.conf.d/10-nvidia.conf
